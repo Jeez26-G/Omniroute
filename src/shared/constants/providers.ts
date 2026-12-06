@@ -215,6 +215,7 @@ export const AGGREGATOR_PROVIDER_IDS = new Set([
   "gisoo",
   "atlascloud",
   "llmtr",
+  "iteracompute",
 ]);
 
 export const ENTERPRISE_CLOUD_PROVIDER_IDS = new Set([
